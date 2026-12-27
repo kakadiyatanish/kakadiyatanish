@@ -1,4 +1,4 @@
-## Hi 👋, I'm Tanish Kakadiya
+## Hi 👋, i'm a data analyst
 
 <!--
 **kakadiyatanish/kakadiyatanish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
